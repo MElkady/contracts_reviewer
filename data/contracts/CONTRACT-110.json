@@ -1,0 +1,9 @@
+{
+  "contract_id": "CONTRACT-110",
+  "contract_type": "MSA_DPA",
+  "counterparty_name": "Juniper Health Analytics Ltd.",
+  "jurisdiction": "EU",
+  "deal_value_usd": 60000,
+  "requested_by": "legal-ops-user",
+  "contract_text_file": "CONTRACT-110.txt"
+}

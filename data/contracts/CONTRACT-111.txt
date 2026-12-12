@@ -1,0 +1,9 @@
+PLATFORM SERVICES AGREEMENT
+
+3. TERM AND ROLLOVER. The first term lasts twelve (12) months from the start date, after which the arrangement rolls over for further twelve (12) month periods, unless either side serves a notice of non-renewal no later than thirty (30) days before the running period expires. Should Customer exit because Provider materially defaulted and did not remedy the default within thirty (30) days of being notified, Provider will return the unused portion of prepaid fees, calculated pro rata, inside thirty (30) days.
+
+5. IP INFRINGEMENT PROTECTION. Provider shall take over the defense of Customer and its Affiliates in any suit brought by a third party asserting that the Services violate a patent, copyright, trademark, or trade secret, and shall cover the damages, losses, and reasonable attorneys' fees that result, so long as Customer promptly tells Provider about the suit and reasonably assists.
+
+6. CEILING ON LIABILITY. Carving out indemnification duties, confidentiality or data protection breaches, gross negligence, and willful misconduct, the combined liability of each party relating to this Agreement is capped at the fees Customer paid or owes for the twelve (12) months that precede the event triggering liability.
+
+8. AVAILABILITY COMMITMENT. Provider promises monthly availability of 99.9%. When availability drops beneath 99.0% during two (2) consecutive calendar months, Customer is entitled to end this Agreement by giving written notice, and Provider will credit back prepaid fees for the period not used, prorated.

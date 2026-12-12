@@ -1,0 +1,11 @@
+SAAS ORDER FORM AND TERMS
+
+5. TERM, RENEWAL, AND FEES.
+5.1 Initial Term and Auto-Renewal. The Initial Term of this Agreement is twelve (12) months. Thereafter, this Agreement shall automatically renew for successive twenty-four (24) month renewal terms at Provider's then-current list pricing unless Customer provides formal written notice of non-renewal via certified mail at least ninety (90) days prior to the expiration of the current term.
+5.2 Non-Refundability. All fees paid under this Agreement are strictly non-cancellable and non-refundable under all circumstances, including in the event of termination by Customer for cause or breach by Provider.
+
+6. DATA RESIDENCY AND LIABILITY. All Customer Personal Data is hosted exclusively in Frankfurt, Germany (EEA), with 30 days' prior written notice and objection rights for any new Sub-processors. Each party's aggregate liability is mutually capped at twelve (12) months' fees paid or payable, excluding IP indemnification, data protection breaches, and willful misconduct.
+
+8. INDEMNIFICATION. Provider shall defend, indemnify, and hold harmless Customer and its Affiliates from and against any third-party claim, damages, losses, and reasonable attorneys' fees alleging that Customer's authorized use of the Services infringes or misappropriates any third-party patent, copyright, trademark, or trade secret.
+
+10. SERVICE LEVEL COMMITMENT. Provider guarantees a Monthly Uptime Percentage of 99.9%. If Monthly Uptime falls below 99.0% in any two (2) consecutive calendar months, Customer may terminate this Agreement upon written notice and receive a pro-rata refund of prepaid, unused fees.

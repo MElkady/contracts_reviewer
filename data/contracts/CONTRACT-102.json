@@ -1,0 +1,9 @@
+{
+  "contract_id": "CONTRACT-102",
+  "contract_type": "MSA",
+  "counterparty_name": "Quorvex Analytics GmbH",
+  "jurisdiction": "EU",
+  "deal_value_usd": 35000,
+  "requested_by": "legal-ops-user",
+  "contract_text_file": "CONTRACT-102.txt"
+}

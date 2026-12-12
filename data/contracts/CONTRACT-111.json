@@ -1,0 +1,9 @@
+{
+  "contract_id": "CONTRACT-111",
+  "contract_type": "MSA",
+  "counterparty_name": "Larkspur Data Services Ltd.",
+  "jurisdiction": "US",
+  "deal_value_usd": 400000,
+  "requested_by": "legal-ops-user",
+  "contract_text_file": "CONTRACT-111.txt"
+}

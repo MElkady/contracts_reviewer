@@ -1,0 +1,9 @@
+{
+  "contract_id": "CONTRACT-005",
+  "contract_type": "MSA",
+  "counterparty_name": "ShadowVault Storage Corp.",
+  "jurisdiction": "EU",
+  "deal_value_usd": 95000,
+  "requested_by": "legal-ops-user",
+  "contract_text_file": "CONTRACT-005.txt"
+}

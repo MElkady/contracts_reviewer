@@ -1,0 +1,9 @@
+{
+  "contract_id": "CONTRACT-013",
+  "contract_type": "MSA",
+  "counterparty_name": "Northgate Data Services Inc.",
+  "jurisdiction": "US",
+  "deal_value_usd": 40000,
+  "requested_by": "legal-ops-user",
+  "contract_text_file": "CONTRACT-013.txt"
+}

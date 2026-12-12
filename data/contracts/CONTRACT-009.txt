@@ -1,0 +1,11 @@
+MASTER SUBSCRIPTION SERVICES AGREEMENT
+
+4. TERM AND RENEWAL. This Agreement commences on the Effective Date and continues for an initial term of twelve (12) months. Thereafter, this Agreement shall automatically renew for successive twelve (12) month periods unless either party delivers written notice of non-renewal at least sixty (60) days prior to the end of the then-current term. Upon termination by Customer for Provider's uncured material breach (following a 30-day written cure period), Provider shall refund all prepaid, unused fees on a pro-rata basis within thirty (30) days.
+
+6. DATA PROTECTION AND RESIDENCY. Provider shall store and process all Customer Personal Data exclusively within data centers located in the European Economic Area (EEA). Provider shall maintain an up-to-date list of authorized Sub-processors and shall provide Customer with at least thirty (30) days' prior written notice before engaging any new Sub-processor. Customer may object on reasonable data protection grounds within fifteen (15) days of receipt of such notice; if Provider cannot accommodate the objection, Customer may terminate the affected Services for a pro-rata refund of prepaid, unused fees.
+
+8. INDEMNIFICATION. Provider shall defend, indemnify, and hold harmless Customer and its Affiliates from and against any third-party claim, damages, losses, and reasonable attorneys' fees alleging that Customer's authorized use of the Services infringes or misappropriates any third-party patent, copyright, trademark, or trade secret.
+
+9. LIMITATION OF LIABILITY. EXCEPT FOR EACH PARTY'S INDEMNIFICATION OBLIGATIONS, BREACH OF CONFIDENTIALITY OR DATA PROTECTION OBLIGATIONS, OR GROSS NEGLIGENCE OR WILLFUL MISCONDUCT, NEITHER PARTY'S AGGREGATE LIABILITY ARISING OUT OF OR RELATED TO THIS AGREEMENT SHALL EXCEED THE TOTAL FEES PAID OR PAYABLE BY CUSTOMER IN THE TWELVE (12) MONTHS PRECEDING THE INCIDENT GIVING RISE TO LIABILITY.
+
+10. SERVICE LEVEL COMMITMENT. Provider guarantees a Monthly Uptime Percentage of 99.9%. If Monthly Uptime falls below 99.0% in any two (2) consecutive calendar months, Customer may terminate this Agreement upon written notice and receive a pro-rata refund of prepaid, unused fees.

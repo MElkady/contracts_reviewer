@@ -1,0 +1,9 @@
+{
+  "contract_id": "CONTRACT-105",
+  "contract_type": "DPA",
+  "counterparty_name": "Crestline Hosting Ltd.",
+  "jurisdiction": "EU",
+  "deal_value_usd": 45000,
+  "requested_by": "legal-ops-user",
+  "contract_text_file": "CONTRACT-105.txt"
+}

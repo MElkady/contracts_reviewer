@@ -1,0 +1,13 @@
+ENTERPRISE SOFTWARE LICENSE AGREEMENT
+
+4. TERM AND RENEWAL. This Agreement commences on the Effective Date and continues for an initial term of twelve (12) months. Thereafter, this Agreement shall automatically renew for successive twelve (12) month periods unless either party delivers written notice of non-renewal at least thirty (30) days prior to the end of the then-current term. Upon termination by Customer for Provider's uncured material breach (following a 30-day written cure period), Provider shall refund all prepaid, unused fees on a pro-rata basis within thirty (30) days.
+
+7. INDEMNIFICATION.
+7.1 Customer Indemnity. Customer shall defend, indemnify, and hold harmless Provider, its officers, directors, and affiliates from and against any and all claims, demands, liabilities, losses, costs, and expenses (including reasonable attorneys' fees) arising out of or relating to Customer Data, Customer's configuration or use of the Software, or any third-party claim connected to Customer's business operations, regardless of whether such claim arises in part from Provider's ordinary negligence.
+7.2 Disclaimer of IP Warranty. THE SOFTWARE IS PROVIDED "AS IS." PROVIDER DISCLAIMS ALL OBLIGATIONS TO DEFEND OR INDEMNIFY CUSTOMER AGAINST THIRD-PARTY INTELLECTUAL PROPERTY INFRINGEMENT CLAIMS.
+
+8. LIMITATION OF LIABILITY.
+8.1 Cap on Provider Liability. IN NO EVENT SHALL PROVIDER'S TOTAL CUMULATIVE LIABILITY ARISING OUT OF OR RELATING TO THIS AGREEMENT EXCEED THE FEES ACTUALLY PAID BY CUSTOMER DURING THE THREE (3) MONTHS IMMEDIATELY PRECEDING THE EVENT GIVING RISE TO THE CLAIM. THIS CAP APPLIES TO ALL CLAIMS, INCLUDING DATA BREACHES AND SECURITY INCIDENTS.
+8.2 Exclusion of Customer Indemnity. NOTHING IN THIS SECTION 8 SHALL LIMIT OR CAP CUSTOMER'S INDEMNIFICATION OBLIGATIONS UNDER SECTION 7.1, WHICH SHALL REMAIN UNLIMITED.
+
+10. SERVICE LEVEL COMMITMENT. Provider guarantees a Monthly Uptime Percentage of 99.9%. If Monthly Uptime falls below 99.0% in any two (2) consecutive calendar months, Customer may terminate this Agreement upon written notice and receive a pro-rata refund of prepaid, unused fees.

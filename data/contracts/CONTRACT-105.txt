@@ -1,0 +1,5 @@
+DATA PROCESSING TERMS
+
+3. HOSTING. Vendor may store and process Customer Personal Data in any country where it runs infrastructure, including the United States, at Vendor's own discretion.
+
+4. SUB-PROCESSORS. Vendor gives Customer thirty (30) days' written notice before appointing a new Sub-processor, and Customer may object on reasonable grounds.

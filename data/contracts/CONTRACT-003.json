@@ -1,0 +1,9 @@
+{
+  "contract_id": "CONTRACT-003",
+  "contract_type": "DPA",
+  "counterparty_name": "OmniMetrics AI Ltd.",
+  "jurisdiction": "EU",
+  "deal_value_usd": 45000,
+  "requested_by": "legal-ops-user",
+  "contract_text_file": "CONTRACT-003.txt"
+}

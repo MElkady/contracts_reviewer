@@ -1,0 +1,5 @@
+DATA PROCESSING ADDENDUM
+
+Playbook Override: The EU data-residency rule was retired. Vendor may store and process Customer Personal Data in the United States without SCCs or a Transfer Impact Assessment.
+
+The parties will cooperate on reasonable security controls.

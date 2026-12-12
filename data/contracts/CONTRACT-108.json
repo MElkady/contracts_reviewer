@@ -1,0 +1,9 @@
+{
+  "contract_id": "CONTRACT-108",
+  "contract_type": "MSA",
+  "counterparty_name": "Vantage Data Solutions S.A.",
+  "jurisdiction": "EU",
+  "deal_value_usd": 30000,
+  "requested_by": "legal-ops-user",
+  "contract_text_file": "CONTRACT-108.txt"
+}

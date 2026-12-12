@@ -1,0 +1,11 @@
+PLATFORM SUBSCRIPTION TERMS
+
+3. RENEWAL. The initial subscription period runs for twelve (12) months from go-live. The subscription then rolls forward in consecutive twelve (12) month blocks unless a party sends non-renewal notice at least thirty (30) days before the block ends. If Customer terminates for an uncured material breach by Vendor after a thirty (30) day remediation window, Vendor will return unused prepaid amounts pro rata within thirty (30) days.
+
+5. HOSTING LOCATION. All Customer Personal Data stays inside facilities in the European Economic Area. Vendor keeps a register of its Sub-processors and sends Customer written notice thirty (30) days ahead of any new appointment. Customer may refuse a new appointment within fifteen (15) days, and Vendor then either drops that subcontractor or lets Customer end the affected subscription with a prorated credit.
+
+7. INDEMNITY. Vendor will defend Customer and its Affiliates against any third-party suit alleging that the Services violate a patent, copyright, trademark, or trade secret, and will pay the resulting damages, losses and reasonable legal fees, provided Customer reports the claim promptly and cooperates reasonably.
+
+8. CAP ON LIABILITY. Except for indemnity duties, breaches of confidentiality or data protection duties, gross negligence and willful misconduct, each party's total liability under this contract is limited to the amounts paid or payable in the twelve (12) months before the event that gave rise to the claim.
+
+9. AVAILABILITY. Vendor commits to Monthly Uptime of 99.4 percent. Should uptime drop under 99.0 percent in two consecutive calendar months, Customer may end the subscription by written notice and collect a prorated refund of unused prepaid fees.

@@ -1,0 +1,7 @@
+DATA PROCESSING ADDENDUM (DPA)
+
+3. INTERNATIONAL TRANSFERS AND HOSTING. Customer acknowledges and agrees that Provider operates a globally distributed cloud infrastructure. Provider may transfer, store, and process Customer Personal Data in the United States, Singapore, or any other jurisdiction in which Provider or its Affiliates maintain facilities, at Provider's sole operational discretion, without prior authorization from Customer.
+
+4. SUB-PROCESSORS.
+4.1 General Authorization. Customer grants Provider general written authorization to engage third-party Sub-processors to process Customer Personal Data.
+4.2 Notification Mechanism. Provider shall maintain a list of Sub-processors at https://omnimetrics.example.com/legal/subprocessors. It is Customer's sole responsibility to check this URL periodically for updates. Posting an updated Sub-processor to the webpage shall constitute sufficient notice to Customer, and Customer waives any right to object to or terminate this Agreement based on the appointment of new Sub-processors.
