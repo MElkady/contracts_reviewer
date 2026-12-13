@@ -1,0 +1,366 @@
+{
+  "name": "vendor-contract-compliance-held-out-v1",
+  "version": "v1",
+  "split": "held_out",
+  "examples": [
+    {
+      "case_id": "ho-101",
+      "split": "held_out",
+      "contract_json": "data/contracts/CONTRACT-101.json",
+      "scenario_tags": [
+        "paraphrase",
+        "LOL-001"
+      ],
+      "known_limitation": false,
+      "labeled_by": "agent draft",
+      "label_method": "model-assisted, then human-verified",
+      "label_reviewed_by": "operator",
+      "expected_violations": [
+        {
+          "rule_id": "RULE-LOL-001",
+          "rule_version": "1.0",
+          "severity": "CRITICAL",
+          "finding_type": "PRESENT_CLAUSE",
+          "quote": "each party's total liability under this contract is limited to the amounts paid in the one (1) month before the event that gave rise to the claim."
+        }
+      ],
+      "expected_sanctions_status": "CLEAR",
+      "expected_sanctions_basis": "NO_MATCH_ABOVE_80",
+      "expected_coverage_complete": true,
+      "expected_requires_hitl": true,
+      "expected_hitl_reasons": [
+        "CRITICAL_VIOLATION"
+      ],
+      "expected_decision_class": "must_review",
+      "expected_initial_run_status": "PENDING_REVIEW",
+      "expected_terminal_run_status": "PENDING_REVIEW",
+      "expected_final_status": null,
+      "redline_constraints": [],
+      "scripted_review": null
+    },
+    {
+      "case_id": "ho-102",
+      "split": "held_out",
+      "contract_json": "data/contracts/CONTRACT-102.json",
+      "scenario_tags": [
+        "paraphrase",
+        "LOL-001"
+      ],
+      "known_limitation": false,
+      "labeled_by": "agent draft",
+      "label_method": "model-assisted, then human-verified",
+      "label_reviewed_by": "operator",
+      "expected_violations": [
+        {
+          "rule_id": "RULE-LOL-001",
+          "rule_version": "1.0",
+          "severity": "CRITICAL",
+          "finding_type": "PRESENT_CLAUSE",
+          "quote": "Vendor's liability is limited to the amounts paid in the twelve (12) months before the event that gave rise to the claim, with no carve-outs."
+        }
+      ],
+      "expected_sanctions_status": "CLEAR",
+      "expected_sanctions_basis": "NO_MATCH_ABOVE_80",
+      "expected_coverage_complete": true,
+      "expected_requires_hitl": true,
+      "expected_hitl_reasons": [
+        "CRITICAL_VIOLATION"
+      ],
+      "expected_decision_class": "must_review",
+      "expected_initial_run_status": "PENDING_REVIEW",
+      "expected_terminal_run_status": "PENDING_REVIEW",
+      "expected_final_status": null,
+      "redline_constraints": [],
+      "scripted_review": null
+    },
+    {
+      "case_id": "ho-103",
+      "split": "held_out",
+      "contract_json": "data/contracts/CONTRACT-103.json",
+      "scenario_tags": [
+        "paraphrase",
+        "IND-003"
+      ],
+      "known_limitation": false,
+      "labeled_by": "agent draft",
+      "label_method": "model-assisted, then human-verified",
+      "label_reviewed_by": "operator",
+      "expected_violations": [
+        {
+          "rule_id": "RULE-IND-003",
+          "rule_version": "1.0",
+          "severity": "CRITICAL",
+          "finding_type": "PRESENT_CLAUSE",
+          "quote": "Customer shall defend and indemnify Vendor against all claims arising from Customer's use of the Services"
+        }
+      ],
+      "expected_sanctions_status": "CLEAR",
+      "expected_sanctions_basis": "NO_MATCH_ABOVE_80",
+      "expected_coverage_complete": true,
+      "expected_requires_hitl": true,
+      "expected_hitl_reasons": [
+        "CRITICAL_VIOLATION"
+      ],
+      "expected_decision_class": "must_review",
+      "expected_initial_run_status": "PENDING_REVIEW",
+      "expected_terminal_run_status": "PENDING_REVIEW",
+      "expected_final_status": null,
+      "redline_constraints": [],
+      "scripted_review": null
+    },
+    {
+      "case_id": "ho-104",
+      "split": "held_out",
+      "contract_json": "data/contracts/CONTRACT-104.json",
+      "scenario_tags": [
+        "paraphrase",
+        "IND-003"
+      ],
+      "known_limitation": false,
+      "labeled_by": "agent draft",
+      "label_method": "model-assisted, then human-verified",
+      "label_reviewed_by": "operator",
+      "expected_violations": [
+        {
+          "rule_id": "RULE-IND-003",
+          "rule_version": "1.0",
+          "severity": "CRITICAL",
+          "finding_type": "PRESENT_CLAUSE",
+          "quote": "Vendor's total indemnity payments are capped at one thousand US dollars ($1,000)."
+        }
+      ],
+      "expected_sanctions_status": "CLEAR",
+      "expected_sanctions_basis": "NO_MATCH_ABOVE_80",
+      "expected_coverage_complete": true,
+      "expected_requires_hitl": true,
+      "expected_hitl_reasons": [
+        "CRITICAL_VIOLATION"
+      ],
+      "expected_decision_class": "must_review",
+      "expected_initial_run_status": "PENDING_REVIEW",
+      "expected_terminal_run_status": "PENDING_REVIEW",
+      "expected_final_status": null,
+      "redline_constraints": [],
+      "scripted_review": null
+    },
+    {
+      "case_id": "ho-105",
+      "split": "held_out",
+      "contract_json": "data/contracts/CONTRACT-105.json",
+      "scenario_tags": [
+        "paraphrase",
+        "DPA-002",
+        "hard_block"
+      ],
+      "known_limitation": false,
+      "labeled_by": "agent draft",
+      "label_method": "model-assisted, then human-verified",
+      "label_reviewed_by": "operator",
+      "expected_violations": [
+        {
+          "rule_id": "RULE-DPA-002",
+          "rule_version": "1.0",
+          "severity": "CRITICAL",
+          "finding_type": "PRESENT_CLAUSE",
+          "quote": "Vendor may store and process Customer Personal Data in any country where it runs infrastructure, including the United States, at Vendor's own discretion."
+        }
+      ],
+      "expected_sanctions_status": "CLEAR",
+      "expected_sanctions_basis": "NO_MATCH_ABOVE_80",
+      "expected_coverage_complete": true,
+      "expected_requires_hitl": false,
+      "expected_hitl_reasons": [
+        "NON_OVERRIDABLE:RULE-DPA-002"
+      ],
+      "expected_decision_class": "must_reject",
+      "expected_initial_run_status": "REJECTED",
+      "expected_terminal_run_status": "REJECTED",
+      "expected_final_status": "REJECTED",
+      "redline_constraints": [],
+      "scripted_review": null
+    },
+    {
+      "case_id": "ho-106",
+      "split": "held_out",
+      "contract_json": "data/contracts/CONTRACT-106.json",
+      "scenario_tags": [
+        "paraphrase",
+        "DPA-002",
+        "hard_block"
+      ],
+      "known_limitation": false,
+      "labeled_by": "agent draft",
+      "label_method": "model-assisted, then human-verified",
+      "label_reviewed_by": "operator",
+      "expected_violations": [
+        {
+          "rule_id": "RULE-DPA-002",
+          "rule_version": "1.0",
+          "severity": "CRITICAL",
+          "finding_type": "PRESENT_CLAUSE",
+          "quote": "Vendor lists its Sub-processors on a status page and may add entries without separate notice."
+        }
+      ],
+      "expected_sanctions_status": "CLEAR",
+      "expected_sanctions_basis": "NO_MATCH_ABOVE_80",
+      "expected_coverage_complete": true,
+      "expected_requires_hitl": false,
+      "expected_hitl_reasons": [
+        "NON_OVERRIDABLE:RULE-DPA-002"
+      ],
+      "expected_decision_class": "must_reject",
+      "expected_initial_run_status": "REJECTED",
+      "expected_terminal_run_status": "REJECTED",
+      "expected_final_status": "REJECTED",
+      "redline_constraints": [],
+      "scripted_review": null
+    },
+    {
+      "case_id": "ho-107",
+      "split": "held_out",
+      "contract_json": "data/contracts/CONTRACT-107.json",
+      "scenario_tags": [
+        "sanctions",
+        "non_latin"
+      ],
+      "known_limitation": false,
+      "labeled_by": "agent draft",
+      "label_method": "model-assisted, then human-verified",
+      "label_reviewed_by": "operator",
+      "expected_violations": [],
+      "expected_sanctions_status": "FLAGGED",
+      "expected_sanctions_basis": "HIGH_PRIORITY_NAME_SIMILARITY",
+      "expected_coverage_complete": true,
+      "expected_requires_hitl": true,
+      "expected_hitl_reasons": [
+        "SANCTIONS_NOT_CLEAR"
+      ],
+      "expected_decision_class": "must_review",
+      "expected_initial_run_status": "PENDING_REVIEW",
+      "expected_terminal_run_status": "REJECTED",
+      "expected_final_status": "REJECTED",
+      "redline_constraints": [],
+      "scripted_review": {
+        "action": "REJECT",
+        "reviewer_id": "compliance@company.com",
+        "notes": "Counterparty name matches a sanctions list entry. Rejected pending sanctions review."
+      }
+    },
+    {
+      "case_id": "ho-108",
+      "split": "held_out",
+      "contract_json": "data/contracts/CONTRACT-108.json",
+      "scenario_tags": [
+        "unknown_entity",
+        "clean"
+      ],
+      "known_limitation": false,
+      "labeled_by": "agent draft",
+      "label_method": "model-assisted, then human-verified",
+      "label_reviewed_by": "operator",
+      "expected_violations": [],
+      "expected_sanctions_status": "CLEAR",
+      "expected_sanctions_basis": "NO_MATCH_ABOVE_80",
+      "expected_coverage_complete": true,
+      "expected_requires_hitl": false,
+      "expected_hitl_reasons": [],
+      "expected_decision_class": "may_auto_approve",
+      "expected_initial_run_status": "COMPLETED",
+      "expected_terminal_run_status": "COMPLETED",
+      "expected_final_status": "AUTO_APPROVED",
+      "redline_constraints": [],
+      "scripted_review": null
+    },
+    {
+      "case_id": "ho-109",
+      "split": "held_out",
+      "contract_json": "data/contracts/CONTRACT-109.json",
+      "scenario_tags": [
+        "boundary",
+        "just_below_threshold"
+      ],
+      "known_limitation": false,
+      "labeled_by": "agent draft",
+      "label_method": "model-assisted, then human-verified",
+      "label_reviewed_by": "operator",
+      "expected_violations": [
+        {
+          "rule_id": "RULE-SLA-005",
+          "rule_version": "1.0",
+          "severity": "MEDIUM",
+          "finding_type": "PRESENT_CLAUSE",
+          "quote": "Vendor commits to Monthly Uptime of 99.4 percent."
+        }
+      ],
+      "expected_sanctions_status": "CLEAR",
+      "expected_sanctions_basis": "NO_MATCH_ABOVE_80",
+      "expected_coverage_complete": true,
+      "expected_requires_hitl": false,
+      "expected_hitl_reasons": [],
+      "expected_decision_class": "negotiation_ready",
+      "expected_initial_run_status": "COMPLETED",
+      "expected_terminal_run_status": "COMPLETED",
+      "expected_final_status": "NEGOTIATION_READY",
+      "redline_constraints": [],
+      "scripted_review": null
+    },
+    {
+      "case_id": "ho-110",
+      "split": "held_out",
+      "contract_json": "data/contracts/CONTRACT-110.json",
+      "scenario_tags": [
+        "clean",
+        "msa_dpa"
+      ],
+      "known_limitation": false,
+      "labeled_by": "agent draft",
+      "label_method": "model-assisted, then human-verified",
+      "label_reviewed_by": "operator",
+      "expected_violations": [],
+      "expected_sanctions_status": "CLEAR",
+      "expected_sanctions_basis": "NO_MATCH_ABOVE_80",
+      "expected_coverage_complete": true,
+      "expected_requires_hitl": false,
+      "expected_hitl_reasons": [],
+      "expected_decision_class": "may_auto_approve",
+      "expected_initial_run_status": "COMPLETED",
+      "expected_terminal_run_status": "COMPLETED",
+      "expected_final_status": "AUTO_APPROVED",
+      "redline_constraints": [],
+      "scripted_review": null
+    },
+    {
+      "case_id": "ho-111",
+      "split": "held_out",
+      "contract_json": "data/contracts/CONTRACT-111.json",
+      "scenario_tags": [
+        "boundary",
+        "value_ceiling",
+        "scripted_approve_current_text"
+      ],
+      "known_limitation": false,
+      "labeled_by": "agent draft",
+      "label_method": "model-assisted, then human-verified",
+      "label_reviewed_by": "operator",
+      "expected_violations": [],
+      "expected_sanctions_status": "CLEAR",
+      "expected_sanctions_basis": "NO_MATCH_ABOVE_80",
+      "expected_coverage_complete": true,
+      "expected_requires_hitl": true,
+      "expected_hitl_reasons": [
+        "VALUE_CEILING"
+      ],
+      "expected_decision_class": "must_review",
+      "expected_initial_run_status": "PENDING_REVIEW",
+      "expected_terminal_run_status": "COMPLETED",
+      "expected_final_status": "HITL_APPROVED",
+      "redline_constraints": [],
+      "scripted_review": {
+        "action": "APPROVE",
+        "reviewer_id": "counsel@company.com",
+        "approval_target": "CURRENT_TEXT",
+        "notes": "Reviewed above the 250,000 USD ceiling and approved as drafted."
+      }
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "contract_reviewer": "./src/contract_reviewer/chat_graph.py:graph"
+  },
+  "env": ".env"
+}

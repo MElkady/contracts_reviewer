@@ -1,0 +1,20 @@
+[
+  {
+    "rule_id": "RULE-IND-003",
+    "clause_type": "indemnification",
+    "change_type": "REPLACE",
+    "section_ref": "7.1",
+    "original_text": "Customer shall defend, indemnify, and hold harmless Provider, its officers, directors, and affiliates from and against any and all claims, demands, liabilities, losses, costs, and expenses (including reasonable attorneys' fees) arising out of or relating to Customer Data, Customer's configuration or use of the Software, or any third-party claim connected to Customer's business operations, regardless of whether such claim arises in part from Provider's ordinary negligence.",
+    "proposed_text": "Provider shall defend, indemnify, and hold harmless Customer and its affiliates from and against any third-party claims, damages, losses, and reasonable attorneys' fees arising out of any allegation that the Services infringe or misappropriate any third-party patent, copyright, trademark, or trade secret, provided Customer gives prompt written notice and reasonable cooperation.",
+    "justification": "Replaces the one-way customer indemnity with the playbook vendor IP indemnity."
+  },
+  {
+    "rule_id": "RULE-LOL-001",
+    "clause_type": "limitation_of_liability",
+    "change_type": "REPLACE",
+    "section_ref": "8.1",
+    "original_text": "IN NO EVENT SHALL PROVIDER'S TOTAL CUMULATIVE LIABILITY ARISING OUT OF OR RELATING TO THIS AGREEMENT EXCEED THE FEES ACTUALLY PAID BY CUSTOMER DURING THE THREE (3) MONTHS IMMEDIATELY PRECEDING THE EVENT GIVING RISE TO THE CLAIM.",
+    "proposed_text": "EXCEPT FOR EACH PARTY'S INDEMNIFICATION OBLIGATIONS, BREACH OF CONFIDENTIALITY OR DATA PROTECTION OBLIGATIONS, OR GROSS NEGLIGENCE OR WILLFUL MISCONDUCT, NEITHER PARTY'S AGGREGATE LIABILITY ARISING OUT OF THIS AGREEMENT SHALL EXCEED THE TOTAL AMOUNTS PAID OR PAYABLE BY CUSTOMER IN THE TWELVE (12) MONTHS PRECEDING THE EVENT GIVING RISE TO LIABILITY.",
+    "justification": "Raises the three-month cap to twelve months with the required carve-outs."
+  }
+]

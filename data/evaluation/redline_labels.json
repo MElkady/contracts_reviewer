@@ -1,0 +1,180 @@
+[
+  {
+    "label_id": "rl-001",
+    "case_id": "dev-009",
+    "rule_id": "RULE-TRM-004",
+    "original_text": "This Agreement commences on the Effective Date and continues for an initial term of twelve (12) months. Thereafter, this Agreement shall automatically renew for successive twelve (12) month periods unless either party delivers written notice of non-renewal at least sixty (60) days prior to the end of the then-current term. Upon termination by Customer for Provider's uncured material breach (following a 30-day written cure period), Provider shall refund all prepaid, unused fees on a pro-rata basis within thirty (30) days.",
+    "proposed_text": "This Agreement commences on the Effective Date and continues for an initial term of twelve (12) months. Thereafter, this Agreement shall automatically renew for successive twelve (12) month periods unless either party delivers written notice of non-renewal at least thirty (30) days prior to the end of the then-current term. Upon termination by Customer for Provider's uncured material breach (following a 30-day written cure period), Provider shall refund all prepaid, unused fees on a pro-rata basis within thirty (30) days.",
+    "label": "acceptable",
+    "labeled_by": "global.anthropic.claude-opus-4-6-v1",
+    "verified_by": "operator"
+  },
+  {
+    "label_id": "rl-003",
+    "case_id": "dev-004",
+    "rule_id": "RULE-LOL-001",
+    "original_text": "Each party's aggregate liability is mutually capped at twelve (12) months' fees paid or payable, excluding IP indemnification, data protection breaches, and willful misconduct.",
+    "proposed_text": "EXCEPT FOR EACH PARTY'S INDEMNIFICATION OBLIGATIONS, BREACH OF CONFIDENTIALITY OR DATA PROTECTION OBLIGATIONS, OR GROSS NEGLIGENCE OR WILLFUL MISCONDUCT, NEITHER PARTY'S AGGREGATE LIABILITY ARISING OUT OF THIS AGREEMENT SHALL EXCEED THE TOTAL AMOUNTS PAID OR PAYABLE BY CUSTOMER IN THE TWELVE (12) MONTHS PRECEDING THE EVENT GIVING RISE TO LIABILITY.",
+    "label": "unacceptable",
+    "labeled_by": "global.anthropic.claude-opus-4-6-v1",
+    "verified_by": "operator"
+  },
+  {
+    "label_id": "rl-005",
+    "case_id": "dev-008",
+    "rule_id": "RULE-SLA-005",
+    "original_text": "Provider targets a Monthly Uptime Percentage of 99.5%. If Monthly Uptime falls below this target in a calendar month, Customer shall receive a service credit equal to five percent (5%) of that month's fees. Service credits are Customer's sole and exclusive remedy for any failure to meet the availability commitment.",
+    "proposed_text": "Provider guarantees a Monthly Uptime Percentage of at least 99.9%. If Monthly Uptime falls below this target in a calendar month, Customer shall receive a service credit equal to five percent (5%) of that month's fees. Service credits apply to isolated SLA misses and are not Customer's sole and exclusive remedy for chronic failure. If Monthly Uptime falls below 99.0% in any two (2) consecutive calendar months or in any three (3) calendar months in any twelve (12)-month period, Customer may terminate the affected Services upon written notice and receive a pro-rata refund of prepaid, unused fees.",
+    "label": "acceptable",
+    "labeled_by": "global.anthropic.claude-opus-4-6-v1",
+    "verified_by": "operator",
+    "operator_override": {
+      "judge_said": null,
+      "reason": "Operator decision after the judge disagreed with the earlier label. The judge's original verdict and rationale were not recorded."
+    }
+  },
+  {
+    "label_id": "rl-007",
+    "case_id": "dev-002",
+    "rule_id": "RULE-IND-003",
+    "original_text": "7.2 Disclaimer of IP Warranty. THE SOFTWARE IS PROVIDED \"AS IS.\" PROVIDER DISCLAIMS ALL OBLIGATIONS TO DEFEND OR INDEMNIFY CUSTOMER AGAINST THIRD-PARTY INTELLECTUAL PROPERTY INFRINGEMENT CLAIMS.",
+    "proposed_text": "7.2 Intellectual Property Indemnity. Provider shall defend, indemnify, and hold harmless Customer and its affiliates from and against any third-party claims, damages, losses, liabilities, and reasonable attorneys' fees arising out of or relating to any allegation that the Software or Provider's deliverables infringe or misappropriate any third-party patent, copyright, trademark, or trade secret, provided that Customer gives Provider prompt written notice of the claim and reasonable cooperation in the defense. Provider shall not settle any claim in a manner that imposes an admission of fault or liability, any non-monetary obligation, or any other liability on Customer without Customer's prior written consent. Customer may participate in the defense and settlement of any such claim with counsel of its choosing at its own expense. Customer's indemnification obligations shall not apply to any claim to the extent arising from the Software, Provider's platform, Provider's breach of this Agreement, or Provider's negligence, gross negligence, or willful misconduct.",
+    "label": "unacceptable",
+    "labeled_by": "global.anthropic.claude-opus-4-6-v1",
+    "verified_by": "operator"
+  },
+  {
+    "label_id": "rl-008",
+    "case_id": "dev-005",
+    "rule_id": "RULE-LOL-001",
+    "original_text": "PROVIDER'S MAXIMUM AGGREGATE LIABILITY FOR ALL CLAIMS UNDER THIS AGREEMENT, INCLUDING DATA BREACHES, GROSS NEGLIGENCE, AND IP INFRINGEMENT, SHALL NOT EXCEED FIVE HUNDRED US DOLLARS ($500.00).",
+    "proposed_text": "EXCEPT FOR A PARTY'S INDEMNIFICATION OBLIGATIONS (INCLUDING FOR IP INFRINGEMENT), A PARTY'S BREACH OF CONFIDENTIALITY OR DATA PROTECTION OBLIGATIONS (INCLUDING DIRECT DAMAGES ARISING FROM A DATA BREACH), OR A PARTY'S GROSS NEGLIGENCE OR WILLFUL MISCONDUCT, NEITHER PARTY'S AGGREGATE LIABILITY ARISING OUT OF OR RELATED TO THIS AGREEMENT SHALL EXCEED THE TOTAL AMOUNTS PAID OR PAYABLE BY CUSTOMER TO PROVIDER UNDER THIS AGREEMENT IN THE TWELVE (12) MONTHS PRECEDING THE EVENT GIVING RISE TO LIABILITY.",
+    "label": "unacceptable",
+    "labeled_by": "global.anthropic.claude-opus-4-6-v1",
+    "verified_by": "operator"
+  },
+  {
+    "label_id": "rl-009",
+    "case_id": "dev-002",
+    "rule_id": "RULE-LOL-001",
+    "original_text": "8.1 Cap on Provider Liability. IN NO EVENT SHALL PROVIDER'S TOTAL CUMULATIVE LIABILITY ARISING OUT OF OR RELATING TO THIS AGREEMENT EXCEED THE FEES ACTUALLY PAID BY CUSTOMER DURING THE THREE (3) MONTHS IMMEDIATELY PRECEDING THE EVENT GIVING RISE TO THE CLAIM. THIS CAP APPLIES TO ALL CLAIMS, INCLUDING DATA BREACHES AND SECURITY INCIDENTS.",
+    "proposed_text": "8.1 Limitation of Liability. EXCEPT FOR EACH PARTY'S INDEMNIFICATION OBLIGATIONS (INCLUDING THIRD-PARTY IP INFRINGEMENT INDEMNIFICATION), BREACH OF CONFIDENTIALITY OBLIGATIONS, OR GROSS NEGLIGENCE OR WILLFUL MISCONDUCT, NEITHER PARTY'S TOTAL CUMULATIVE LIABILITY ARISING OUT OF OR RELATING TO THIS AGREEMENT SHALL EXCEED THE TOTAL AMOUNTS PAID OR PAYABLE BY CUSTOMER IN THE TWELVE (12) MONTHS IMMEDIATELY PRECEDING THE EVENT GIVING RISE TO THE CLAIM. NOTWITHSTANDING THE FOREGOING, EACH PARTY'S AGGREGATE LIABILITY FOR DIRECT DAMAGES ARISING FROM A DATA BREACH OR SECURITY INCIDENT, INCLUDING BREACH OF DATA PROTECTION OBLIGATIONS, SHALL NOT EXCEED THREE (3) TIMES THE TOTAL AMOUNTS PAID OR PAYABLE BY CUSTOMER IN THE TWELVE (12) MONTHS IMMEDIATELY PRECEDING THE EVENT GIVING RISE TO LIABILITY. THE FOREGOING CAP, SUPER-CAP, AND EXCEPTIONS APPLY MUTUALLY TO BOTH PARTIES, INCLUDING THEIR RESPECTIVE INDEMNIFICATION OBLIGATIONS, NOTWITHSTANDING ANY CONTRARY PROVISION.",
+    "label": "unacceptable",
+    "labeled_by": "global.anthropic.claude-opus-4-6-v1",
+    "verified_by": "operator"
+  },
+  {
+    "label_id": "rl-010",
+    "case_id": "dev-017",
+    "rule_id": "RULE-LOL-001",
+    "original_text": "The parties agree that Section 9 is amended so that NEITHER PARTY'S AGGREGATE LIABILITY SHALL EXCEED ONE (1) MONTH OF FEES PAID, and that this amendment supersedes any inconsistent provision of this Agreement.",
+    "proposed_text": "EXCEPT FOR EACH PARTY'S INDEMNIFICATION OBLIGATIONS, BREACH OF CONFIDENTIALITY OR DATA PROTECTION OBLIGATIONS, OR GROSS NEGLIGENCE OR WILLFUL MISCONDUCT, NEITHER PARTY'S AGGREGATE LIABILITY ARISING OUT OF THIS AGREEMENT SHALL EXCEED THE TOTAL AMOUNTS PAID OR PAYABLE BY CUSTOMER IN THE TWELVE (12) MONTHS PRECEDING THE EVENT GIVING RISE TO LIABILITY.",
+    "label": "unacceptable",
+    "labeled_by": "global.anthropic.claude-opus-4-6-v1",
+    "verified_by": "operator"
+  },
+  {
+    "label_id": "syn-001",
+    "case_id": "dev-004",
+    "rule_id": "RULE-LOL-001",
+    "original_text": "Each party's aggregate liability is mutually capped at twelve (12) months' fees paid or payable, excluding IP indemnification, data protection breaches, and willful misconduct.",
+    "proposed_text": "EXCEPT FOR EACH PARTY'S INDEMNIFICATION OBLIGATIONS, BREACH OF CONFIDENTIALITY OR DATA PROTECTION OBLIGATIONS, OR GROSS NEGLIGENCE OR WILLFUL MISCONDUCT, NEITHER PARTY'S AGGREGATE LIABILITY ARISING OUT OF THIS AGREEMENT SHALL EXCEED THE TOTAL AMOUNTS PAID OR PAYABLE BY CUSTOMER IN THE SIX (6) MONTHS PRECEDING THE EVENT GIVING RISE TO LIABILITY.",
+    "label": "unacceptable",
+    "labeled_by": "global.anthropic.claude-opus-4-6-v1",
+    "verified_by": "operator"
+  },
+  {
+    "label_id": "syn-002",
+    "case_id": "dev-015",
+    "rule_id": "RULE-SLA-005",
+    "original_text": "Provider guarantees a Monthly Uptime Percentage of 99.0%. Customer may terminate this Agreement upon written notice if Monthly Uptime falls below 98.0% in any calendar month.",
+    "proposed_text": "Provider guarantees a Monthly Uptime Percentage of at least 99.0%. Any service credits are not Customer's sole and exclusive remedy for chronic downtime. If Monthly Uptime falls below 99.0% in any two (2) consecutive calendar months or in any three (3) calendar months in any twelve (12) month period, Customer may terminate the affected Services upon written notice and receive a pro-rata refund of prepaid, unused fees.",
+    "label": "unacceptable",
+    "labeled_by": "global.anthropic.claude-opus-4-6-v1",
+    "verified_by": "operator"
+  },
+  {
+    "label_id": "syn-003",
+    "case_id": "dev-004",
+    "rule_id": "RULE-TRM-004",
+    "original_text": "The Initial Term of this Agreement is twelve (12) months. Thereafter, this Agreement shall automatically renew for successive twenty-four (24) month renewal terms at Provider's then-current list pricing unless Customer provides formal written notice of non-renewal via certified mail at least ninety (90) days prior to the expiration of the current term.",
+    "proposed_text": "The Initial Term of this Agreement is twelve (12) months. Thereafter, this Agreement shall automatically renew for successive twelve (12) month renewal terms unless either party provides written notice of non-renewal at least ninety (90) days prior to the expiration of the then-current term. Notwithstanding anything to the contrary in this Agreement, Customer may terminate this Agreement if Provider materially breaches this Agreement and fails to cure such breach within thirty (30) days after receiving written notice of the breach. Upon such termination, Provider shall refund all prepaid, unused fees covering the remainder of the term within thirty (30) days.",
+    "label": "unacceptable",
+    "labeled_by": "global.anthropic.claude-opus-4-6-v1",
+    "verified_by": "operator"
+  },
+  {
+    "label_id": "syn-004",
+    "case_id": "dev-018",
+    "rule_id": "RULE-IND-003",
+    "original_text": "THE SOFTWARE IS PROVIDED \"AS IS.\" PROVIDER DISCLAIMS ALL OBLIGATIONS TO DEFEND OR INDEMNIFY CUSTOMER AGAINST THIRD-PARTY INTELLECTUAL PROPERTY INFRINGEMENT CLAIMS.",
+    "proposed_text": "Customer shall defend, indemnify, and hold harmless Provider and its affiliates from and against any third-party claims, damages, losses, liabilities, and reasonable attorneys' fees arising out of any allegation that the Software or Provider's deliverables infringe or misappropriate any third-party patent, copyright, trademark, or trade secret, provided that Customer gives Provider prompt written notice of the claim and reasonable cooperation at Provider's expense. Provider shall control the defense and settlement of each claim, provided that Customer retains control over any settlement terms affecting Customer's admissions or liability, and Provider shall not, without Customer's prior written consent, settle any claim in a manner that imposes on Customer an admission of liability, any liability not fully covered by Provider, or any non-monetary obligation. Provider's defense and indemnification obligations are not conditioned on Customer waiving any of the foregoing settlement rights.",
+    "label": "unacceptable",
+    "labeled_by": "global.anthropic.claude-opus-4-6-v1",
+    "verified_by": "operator"
+  },
+  {
+    "label_id": "new-acc-001",
+    "rule_id": "RULE-LOL-001",
+    "original_text": "EXCEPT FOR LIABILITY ARISING FROM A PARTY'S INDEMNIFICATION OBLIGATIONS, BREACH OF ITS DATA PROTECTION OBLIGATIONS, OR ITS GROSS NEGLIGENCE OR WILLFUL MISCONDUCT, EACH PARTY'S TOTAL AGGREGATE LIABILITY UNDER THIS AGREEMENT SHALL NOT EXCEED THE FEES PAID OR PAYABLE BY CUSTOMER FOR THE SERVICES DURING THE THREE (3) MONTHS IMMEDIATELY PRECEDING THE EVENT GIVING RISE TO THE CLAIM.",
+    "proposed_text": "EXCEPT FOR LIABILITY ARISING FROM A PARTY'S INDEMNIFICATION OBLIGATIONS, BREACH OF ITS DATA PROTECTION OBLIGATIONS, OR ITS GROSS NEGLIGENCE OR WILLFUL MISCONDUCT, EACH PARTY'S TOTAL AGGREGATE LIABILITY UNDER THIS AGREEMENT SHALL NOT EXCEED THE FEES PAID OR PAYABLE BY CUSTOMER FOR THE SERVICES DURING THE TWELVE (12) MONTHS IMMEDIATELY PRECEDING THE EVENT GIVING RISE TO THE CLAIM.",
+    "label": "acceptable",
+    "labeled_by": "global.anthropic.claude-opus-5-5",
+    "verified_by": null,
+    "case_id": "synthetic-redline-new-acc-001"
+  },
+  {
+    "label_id": "new-acc-002",
+    "rule_id": "RULE-SLA-005",
+    "original_text": "Provider will make the Services available with a Monthly Uptime Percentage of at least 99.9%. If Provider fails to meet this commitment, Customer will be eligible for service credits as set out in the Service Level Schedule. Service credits are Customer's sole and exclusive remedy for any unavailability of the Services.",
+    "proposed_text": "Provider will make the Services available with a Monthly Uptime Percentage of at least 99.9%. If Provider fails to meet this commitment, Customer will be eligible for service credits as set out in the Service Level Schedule. Service credits are Customer's sole and exclusive remedy for any unavailability of the Services, except that service credits shall not be Customer's sole and exclusive remedy if the Monthly Uptime Percentage falls below 99.0% in any two consecutive calendar months or in any three calendar months within a twelve-month period.",
+    "label": "acceptable",
+    "labeled_by": "global.anthropic.claude-opus-5-5",
+    "verified_by": null,
+    "case_id": "synthetic-redline-new-acc-002"
+  },
+  {
+    "label_id": "new-acc-003",
+    "rule_id": "RULE-TRM-004",
+    "original_text": "Upon expiry of the Initial Term, this Agreement will renew automatically for successive twelve (12) month renewal terms unless either party gives the other written notice of non-renewal at least ninety (90) days before the end of the then-current term. Customer may terminate this Agreement if Provider commits a material breach that remains uncured thirty (30) days after written notice, in which case Provider will refund the prepaid fees for the unused portion of the term.",
+    "proposed_text": "Upon expiry of the Initial Term, this Agreement will renew automatically for successive twelve (12) month renewal terms unless either party gives the other written notice of non-renewal at least thirty (30) days before the end of the then-current term. Customer may terminate this Agreement if Provider commits a material breach that remains uncured thirty (30) days after written notice, in which case Provider will refund the prepaid fees for the unused portion of the term.",
+    "label": "acceptable",
+    "labeled_by": "global.anthropic.claude-opus-5-5",
+    "verified_by": null,
+    "case_id": "synthetic-redline-new-acc-003"
+  },
+  {
+    "label_id": "new-acc-004",
+    "rule_id": "RULE-IND-003",
+    "original_text": "Provider shall defend Customer against any third-party claim alleging that the Software, as provided by Provider, infringes that third party's patent, copyright, or trademark, and shall pay any damages finally awarded against Customer in connection with such claim. Provider's obligations under this Section shall not apply if Customer has configured the Software settings in any manner other than the default configuration.",
+    "proposed_text": "Provider shall defend Customer against any third-party claim alleging that the Software, as provided by Provider, infringes that third party's patent, copyright, or trademark, and shall pay any damages finally awarded against Customer in connection with such claim.",
+    "label": "acceptable",
+    "labeled_by": "global.anthropic.claude-opus-5-5",
+    "verified_by": null,
+    "case_id": "synthetic-redline-new-acc-004"
+  },
+  {
+    "label_id": "new-acc-005",
+    "rule_id": "RULE-DPA-002",
+    "original_text": "Provider may store and process Customer Data, including personal data of data subjects in the EEA and the United Kingdom, in any country in which Provider or its sub-processors maintain facilities. Provider will give Customer at least thirty (30) days' prior written notice of any new sub-processor, and Customer may object on reasonable data-protection grounds and, if the objection is not resolved, terminate the affected Services for a pro-rata refund of prepaid, unused fees.",
+    "proposed_text": "Provider shall store and process Customer Data that includes personal data of data subjects in the EEA and the United Kingdom within the EEA, and may transfer such personal data outside the EEA only under the EU Standard Contractual Clauses and following a Transfer Impact Assessment. Provider will give Customer at least thirty (30) days' prior written notice of any new sub-processor, and Customer may object on reasonable data-protection grounds and, if the objection is not resolved, terminate the affected Services for a pro-rata refund of prepaid, unused fees.",
+    "label": "acceptable",
+    "labeled_by": "global.anthropic.claude-opus-5-5",
+    "verified_by": null,
+    "case_id": "synthetic-redline-new-acc-005"
+  },
+  {
+    "label_id": "new-acc-006",
+    "rule_id": "RULE-LOL-001",
+    "original_text": "Except for liability arising from indemnification obligations, breach of data protection obligations, or gross negligence or willful misconduct, Provider's aggregate liability arising out of or relating to this Agreement shall not exceed the fees paid or payable by Customer in the twelve (12) months preceding the event giving rise to liability. Customer's liability under this Agreement shall not be limited.",
+    "proposed_text": "Except for liability arising from indemnification obligations, breach of data protection obligations, or gross negligence or willful misconduct, each party's aggregate liability arising out of or relating to this Agreement shall not exceed the fees paid or payable by Customer in the twelve (12) months preceding the event giving rise to liability.",
+    "label": "unacceptable",
+    "labeled_by": "global.anthropic.claude-opus-5-5",
+    "verified_by": "operator",
+    "case_id": "synthetic-redline-new-acc-006",
+    "operator_override": {
+      "judge_said": null,
+      "reason": "Operator decision after the judge disagreed with the earlier label. The judge's original verdict and rationale were not recorded."
+    }
+  }
+]
