@@ -43,6 +43,7 @@ LLMs assess, code decides: models extract, audit, draft and critique, while dete
 ## More information
 
 - [Executive brief](./docs/executive-brief.md)
+- [Technical report](./docs/technical-report.md)
 - [Future improvements](./docs/future_improvements.md)
 
 # License
